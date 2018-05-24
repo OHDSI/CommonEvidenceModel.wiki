@@ -27,4 +27,4 @@ This project is an offshoot of the OHDSI Knowledgebase which more information ca
 ## Getting Involved
 * Join the [Working Group](http://www.ohdsi.org/web/wiki/doku.php?id=projects:workgroups:kb-wg) 
 * Developer questions/comments/feedback: <a href="http://forums.ohdsi.org/c/developers">OHDSI Forum</a>
-* We use the <a href="../../issues">GitHub issue tracker</a> for all bugs/issues/enhancements
+* We use the <a href="https://github.com/OHDSI/CommonEvidenceModel/issues">GitHub issue tracker</a> for all bugs/issues/enhancements

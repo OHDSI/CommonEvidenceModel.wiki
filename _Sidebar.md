@@ -4,6 +4,6 @@
 
 **[Postprocessing - Evidence Unify]()**
 
-**[Postprocessing - Negative Controls](negativeControls.md)**
-*[Generating Negative Controls in ATLAS](negativeControlsAtlas.md)*
+**[Postprocessing - Negative Controls](postProcessing/negativeControls.md)**
+*[Generating in ATLAS](postProcessing/negativeControlsAtlas.md)*
 
