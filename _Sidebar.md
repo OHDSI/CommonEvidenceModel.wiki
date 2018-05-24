@@ -1,9 +1,9 @@
 **[Home](https://github.com/OHDSI/CommonEvidenceModel/wiki)**
 
-**[Data Processing](https://github.com/OHDSI/CommonEvidenceModel/wiki/dataProcessing.md)**
+**[Data Processing](https://github.com/OHDSI/CommonEvidenceModel/wiki/dataProcessing)**
 
-**[Postprocessing - Evidence Unify]()**
+**[Postprocessing - Evidence Unify](https://github.com/OHDSI/CommonEvidenceModel/wiki/evidenceUnify)**
 
-**[Postprocessing - Negative Controls](https://github.com/OHDSI/CommonEvidenceModel/wiki/postProcessing/negativeControls.md)**
-*[Generating in ATLAS](https://github.com/OHDSI/CommonEvidenceModel/wiki/postProcessing/negativeControlsAtlas.md)*
+**[Postprocessing - Negative Controls](https://github.com/OHDSI/CommonEvidenceModel/wiki/negativeControls)**
+*[Generating in ATLAS](https://github.com/OHDSI/CommonEvidenceModel/wiki/negativeControlsAtlas)*
 
