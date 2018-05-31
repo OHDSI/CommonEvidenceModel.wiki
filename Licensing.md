@@ -1,16 +1,14 @@
-# Licensing
-
-## SPLICER - Adverse Drug Reactions Extracted from United States Structured Product Labels
+### SPLICER - Adverse Drug Reactions Extracted from United States Structured Product Labels
 
 SPLICER data are licensed under http://creativecommons.org/licenses/by-nc-sa/4.0/ meaning they are for non-commercial work only. If you are a commercial organization, please contact Regenstrief Institute for licensing information (mailto:allenkat@regenstrief.org). Non-commercial users please be sure to cite the following paper for any work you publish or present that used SPLICER data:
 
 Duke J, Friedlin J, Li X. Consistency in the safety labeling of bioequivalent medications. Pharmacoepidemiol Drug Saf. 2013 Mar;22(3):294-301. doi:10.1002/pds.3351. Epub 2012 Oct 8. PubMed PMID: 23042584.
 
-## EU PL ADR
+### EU PL ADR
 
 The EU SPC source provides adverse drug events extracted from EU SPCs by the [PROTECT](http://www.imi-protect.eu/about.shtml) collaborative. See the online documentation for the [PROTECT Adverse Drug Reactions Database](http://www.imi-protect.eu/adverseDrugReactions.shtml) for a liability disclaimer.
 
-## MEDLINE
+### MEDLINE
 
 The scripts in this folder retrieve PubMed/MEDLINE records for indexed literature reporting adverse drug events. The data is derived by the Laertes developer using a licensed copy of the publicly available PubMed database.
 
@@ -28,7 +26,7 @@ Avillach P, Dufour JC, Diallo G, Salvo F, Joubert M, Thiessard F, Mougin F, Trif
 
 Winnenburg R, Sorbello A, Ripple A, Harpaz R, Tonning J, Szarfman A, Francis H, Bodenreider O. Leveraging MEDLINE indexing for pharmacovigilance - Inherent limitations and mitigation strategies. J Biomed Inform. 2015 Oct;57:425-35. doi: 10.1016/j.jbi.2015.08.022. Epub 2015 Sep 2. PubMed PMID: 26342964; PubMed Central PMCID: PMC4775467.
 
-## Semantic Medline (SemMedDB)
+### Semantic Medline (SemMedDB)
 
 The [Semantic MEDLINE Database](http://skr3.nlm.nih.gov/SemMedDB/) is a repository of semantic predications (subject-predicate-object triples) extracted by SemRep, a semantic interpreter of biomedical text. The webservice provides data queried from the Semantic MEDLINE Database and PubMed/Medline. Please cite the following paper in any publications or presentations of work that uses the data:
 
@@ -46,13 +44,13 @@ The name of the U.S. Department of Health and Human Services, National Institute
 Neither the United States Government, U.S. Department of Health and Human Services, National Institutes of Health, National Library of Medicine, Lister Hill National Center for Biomedical Communications, nor any of its agencies, contractors, subcontractors or employees of the United States Government make any warranties, expressed or implied, with respect to any SKR resource, and, furthermore, assume no liability for any party's use, or the results of such use, of any part of these tools.
 These terms and conditions are in effect as long as the user retains any part of any SKR resource.
 
-## FAERS / AEOLUS
+### FAERS / AEOLUS
 
 Please be sure to cite the following paper for any work you publish or present that used AERS count or signal data:
 
 Banda JM, Evans L, Vanguri RS, Tatonetti NP, Ryan PB, Shah NH. A curated and standardized adverse drug event resource to accelerate drug safety research. Sci Data. 2016 May 10;3:160026. doi: 10.1038/sdata.2016.26. PubMed PMID: 27193236; PubMed Central PMCID: PMC4872271.
 
-## Comparative Toxicogenomics Database Drug-disease associations
+### Comparative Toxicogenomics Database Drug-disease associations
 
 Legal Notices
 

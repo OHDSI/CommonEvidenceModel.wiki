@@ -1,8 +1,10 @@
+### WebAPI
+
 To learn more about the WebAPI associated with the CommonEvidenceModel please refer to the OHDSI WebAPI documentation:
 
 [OHDSI WebAPI](http://webapidoc.ohdsi.org/job/broadsea-webtools/ws/target/miredot/index.html)
 
-# WebAPI call examples
+#### WebAPI call examples
 
 == Information on all Laertes evidence services [GET]==
 
@@ -47,3 +49,11 @@ http://api.ohdsi.org/WebAPI/evidence/<source>/{DRUG or HOI CONCEPT ID}
 ```
 
 Example: http://api.ohdsi.org/WebAPI/evidence/CS1/752061
+
+### Request a Data Cut
+
+Extracts of processed CommonEvidenceModel data can be requested from Erica A. Voss (EVoss3@its.jnj.com) or Lee Evans (levans@ltscomputingllc.com).
+
+### Access to Database
+
+At this time we do not provide access to the production database unless directly part of the [Pharmacovigilance Evidence Investigation Workgroup](http://www.ohdsi.org/web/wiki/doku.php?id=projects:workgroups:kb-wg) or there is an active research need.
