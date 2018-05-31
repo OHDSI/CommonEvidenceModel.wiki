@@ -1,5 +1,3 @@
-Negative Controls - PREP
-====================
 Typically, when processing negative controls it is performed given a input of concept of interest requesting outcomes of interest.  However, there are a few steps that can be performed regardless of the users inputs.  This package handles those steps.
 
 ## Concept Universe
