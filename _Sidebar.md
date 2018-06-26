@@ -8,4 +8,4 @@
 * [Initial Processing](https://github.com/OHDSI/CommonEvidenceModel/wiki/Negative-Controls-Prep)
 * [Generating in ATLAS](https://github.com/OHDSI/CommonEvidenceModel/wiki/Negative-Controls-In-ATLAS)
 
-**[DataAccess](https://github.com/OHDSI/CommonEvidenceModel/wiki/Data-Access)**
+**[Data Access](https://github.com/OHDSI/CommonEvidenceModel/wiki/Data-Access)**

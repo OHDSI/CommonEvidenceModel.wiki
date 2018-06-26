@@ -4,6 +4,8 @@ To learn more about the WebAPI associated with the CommonEvidenceModel please re
 
 [OHDSI WebAPI](http://webapidoc.ohdsi.org/job/broadsea-webtools/ws/target/miredot/index.html)
 
+Additional documentation can be found at [FAIRsharing.org](https://fairsharing.org/biodbcore-001093/). 
+
 #### WebAPI call examples
 
 == Information on all Laertes evidence services [GET]==
