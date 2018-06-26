@@ -11,6 +11,12 @@ This project is an offshoot of the OHDSI Knowledgebase which more information ca
 * Voss EA, Boyce RD, Ryan PB, van der Lei J, Rijnbeek PR, Schuemie MJ. Accuracy of an automated knowledge base for identifying drug adverse reactions. J Biomed Inform. 2017 Feb;66:72-81. doi: 10.1016/j.jbi.2016.12.005. Epub 2016 Dec 16. [PubMed PMID: 27993747](https://www.ncbi.nlm.nih.gov/pubmed/27993747); PubMed Central PMCID: PMC5316295.
 * Knowledge Base workgroup of the Observational Health Data Sciences and Informatics (OHDSI) collaborative. Large-scale adverse effects related to treatment evidence standardization (LAERTES): an open scalable system for linking pharmacovigilance evidence sources with clinical data. J Biomed Semantics. 2017 Mar 7;8(1):11. doi: 10.1186/s13326-017-0115-3. PubMed PMID: 28270198; [PubMed Central PMCID: PMC5341176](https://www.ncbi.nlm.nih.gov/pubmed/28270198).
 
+## Release Information
+
+There are two parts of release identification which are documented in the SOURCE table
+* SOURCE.DATE = date data is released
+* SOURCE.VERSION = code release version
+
 ## Data Status
 
 | source_id|description|provenance|contributor_organization|contact_name|creation_date|coverage_start_date|coverage_end_date|version_identifier |
