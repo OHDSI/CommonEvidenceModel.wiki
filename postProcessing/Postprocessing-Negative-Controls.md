@@ -12,13 +12,13 @@ Often epidemiologic studies on observational data declare results statistically 
 
 Typically, negative controls are processed for a user given a set of concepts of interest.  However, some data processing can occur prior to a given user’s request for negative controls.  Find detailed documentation here on the preparatory processing.
 
-[Negative Controls Prep](https://github.com/OHDSI/CommonEvidenceModel/blob/master/postProcessingNegativeControlsPrep/README.md)
+[Negative Controls Prep](https://github.com/OHDSI/CommonEvidenceModel/wiki/Negative-Controls-Prep)
 
 ##### Where to Obtain Negative Controls
 
 OHDSI has built a tool called ATLAS where negative controls can be processed calling evidence from the CommonEvidenceModel.  See detailed information here on how to perform this process.
 
-[Getting Negative Controls from ATLAS](https://github.com/OHDSI/CommonEvidenceModel/blob/master/postProcessingNegativeControls/README-ATLAS.md)
+[Getting Negative Controls from ATLAS](https://github.com/OHDSI/CommonEvidenceModel/wiki/Negative-Controls-In-ATLAS)
 
 ##### Best Practices of Obtaining Negative Controls
 
