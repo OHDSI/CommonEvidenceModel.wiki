@@ -14,7 +14,7 @@ Additional documentation can be found at [FAIRsharing.org](https://fairsharing.o
 http://YOUR SERVER/WebAPI/evidence/<source>/info
 ```
 
-Example: http://api.ohdsi.org/WebAPI/evidence/CS1/info
+Example: http://api.ohdsi.org/WebAPI/evidence/CEM/info
 
  
 == Evidence  by drug concept id (any level in the drug hierarcchy) [GET]==
@@ -23,7 +23,7 @@ Example: http://api.ohdsi.org/WebAPI/evidence/CS1/info
 http://YOUR SERVER/WebAPI/evidence/<source>/drug/{CONCEPT ID}
 ```
 
-Example: http://api.ohdsi.org/WebAPI/evidence/CS1/drug/752061
+Example: http://api.ohdsi.org/WebAPI/evidence/CEM/drug/752061
 
 
 == Evidence by HOI concept id [GET]==
@@ -32,7 +32,7 @@ Example: http://api.ohdsi.org/WebAPI/evidence/CS1/drug/752061
 http://YOUR SERVER/WebAPI/evidence/<source>/hoi/{CONCEPT ID}
 ```
 
-Example: http://api.ohdsi.org/WebAPI/evidence/CS1/hoi/320073
+Example: http://api.ohdsi.org/WebAPI/evidence/CEM/hoi/320073
 
 
 == Evidence by concatenated drug and HOI concept id [GET]==
@@ -41,7 +41,7 @@ Example: http://api.ohdsi.org/WebAPI/evidence/CS1/hoi/320073
 http://YOUR SERVER/WebAPI/evidence/<source>/hoi/{DRUG CONCEPT ID}-{HOI CONCEPT ID}
 ```
 
-Example: http://api.ohdsi.org/WebAPI/evidence/CS1/drughoi/19059744-381591
+Example: http://api.ohdsi.org/WebAPI/evidence/CEM/drughoi/19059744-381591
 
 
 == Evidence with any OHDSI concept id representing an RxNorm or SNOMED concept==
@@ -50,7 +50,7 @@ Example: http://api.ohdsi.org/WebAPI/evidence/CS1/drughoi/19059744-381591
 http://api.ohdsi.org/WebAPI/evidence/<source>/{DRUG or HOI CONCEPT ID}
 ```
 
-Example: http://api.ohdsi.org/WebAPI/evidence/CS1/752061
+Example: http://api.ohdsi.org/WebAPI/evidence/CEM/752061
 
 ### Request a Data Cut
 
