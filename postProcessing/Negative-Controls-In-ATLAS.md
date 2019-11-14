@@ -67,8 +67,23 @@ If you are using ATLAS release 2.4.0 or higher you can generate negative control
 | RC | "RC" which stands for "record counts" and shows the users how often the exact concept appears in in the selected database. |	
 | DRC  | "DRC" which stands for "descendant record counts" and shows how often the concept and its descendants show up in the selected database. |
 
+## Setting up ATLAS
+If you would like to set up ATLAS to generate negative controls within your own environment, you need the following exported tables from CEM:
+ - CEM_UNIFIED - All translated evidence in CEM is placed into one unified table structure.
+ - NC_LU_CONCEPT_UNIVERSE - a list of potential exposure-outcome pairs source from a large US claims database
+
+Information about the table structures can be found here:
+[CEM Documentation](https://github.com/OHDSI/CommonEvidenceModel/tree/master/documentation)
+ 
+Additionally you will need this OMOP Vocabulary table:
+ - CONCEPT_ANCESTOR - from the OMOP Vocabulary and provides a complete hierarchical relationship between concepts.
+
+Information about the CONCEPT_ANCESTOR table structure can be found on the CDM GitHub:
+[CDM GitHub](https://github.com/OHDSI/CommonDataModel) 
+
 Contact Erica Voss, Anthony Sena, or Lee Evans support in generating negative controls in your local ATLAS environment.
 
 ## References
 
 1. Evans SJ, Waller PC, Davis S. Use of proportional reporting ratios (PRRs) for signal generation from spontaneous adverse drug reaction reports. Pharmacoepidemiol Drug Saf. 2001 Oct-Nov;10(6):483-6. PubMed PMID: 11828828.
+2. "Common Data Model:  CONCEPT_ANCESTOR." from https://github.com/OHDSI/CommonDataModel/wiki/CONCEPT_ANCESTOR.
