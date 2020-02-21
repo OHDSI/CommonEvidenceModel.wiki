@@ -26,8 +26,9 @@ Currently the evidence that is populated in the CEM_UNIFIED table includes:
  - Information from Medline using Avillach approach
  - Adverse event information from SemMedDB
  - European Product Label adverse event information
- - Spontaneous Report information from AEOLUS
+ - Spontaneous Report information from AEOLUS (PRR, ROR, CHI_SQUARE, COUNT)
  - Co-occurrence of terms found from PubMed
+ - Clinical trial data from SPLICER (Randomized Trials with Parallel Assignment Only)
  
 For more information on these data approaches [here](https://github.com/OHDSI/CommonEvidenceModel/wiki#data-status).
 
